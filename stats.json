@@ -1,60 +1,60 @@
 {
   "stats": {
-    "total_articles": 3948,
+    "total_articles": 3971,
     "source_count": 18,
     "date_range": {
       "start": "2026-06-15",
-      "end": "2026-12-21"
+      "end": "2026-12-22"
     },
-    "last_update": "2026-12-21T09:00:16.472899"
+    "last_update": "2026-12-22T09:00:23.080666"
   },
   "latest": [
     {
-      "id": 4559,
-      "title": "【财经早餐】2026.12.21星期一",
+      "id": 4581,
+      "title": "【财经早餐】2026.12.22星期二",
       "source": "财经早餐",
-      "publish_date": "2026-12-21",
-      "url": "https://mp.weixin.qq.com/s/Cqa1wju3fngf7HRkmwpToQ",
+      "publish_date": "2026-12-22",
+      "url": "https://mp.weixin.qq.com/s/F2dK3eSS_H9no9QofYPa2Q",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4560,
-      "title": "万紫千鸿入主一年，蒋智如何改造雪榕生物",
+      "id": 4582,
+      "title": "15亿起，信达加码全球化“创新源头”",
       "source": "财经早餐",
-      "publish_date": "2026-12-21",
-      "url": "https://mp.weixin.qq.com/s/M4POb4vfvlcdKEoqUz2u4w",
+      "publish_date": "2026-12-22",
+      "url": "https://mp.weixin.qq.com/s/Kd73gGB6XEpx3azcNPii0g",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4561,
-      "title": "从“卖单品”到“卖场景”，海尔智家大白电首发小白鲨衣食套系",
-      "source": "财经早餐",
-      "publish_date": "2026-12-21",
-      "url": "https://mp.weixin.qq.com/s/_QCZCeKw-pCXhIxSttt30w",
+      "id": 4585,
+      "title": "欧莱雅&amp;CNRS｜Langmuir 2026｜防晒彩妆成膜在脸上，应是可变形软基底，而非刚性基底，因而需要优化薄膜脱粘动力学的测试方法",
+      "source": "非科学美妆传播",
+      "publish_date": "2026-12-22",
+      "url": "https://mp.weixin.qq.com/s/nh4lB1UWVbDUYUXOEmdG8Q",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4558,
-      "title": "真皮成纤维细胞衰老：皮肤老化的细胞学机制",
-      "source": "肤见未来实验室",
-      "publish_date": "2026-12-21",
-      "url": "https://mp.weixin.qq.com/s/Gee2IRNIEwHieKsXg8W5UA",
-      "summary": "",
-      "keywords": [],
-      "cover": ""
-    },
-    {
-      "id": 4553,
-      "title": "卡奥斯黄岛工厂获WCM世界级制造中国奖；京东工业落地德国并发布JoyIndustrial 2.0；国联股份成立深圳启迈数智 丨产业互联网周报",
+      "id": 4572,
+      "title": "家居香氛，正经历“华强北”时代",
       "source": "亿邦动力",
-      "publish_date": "2026-12-20",
-      "url": "https://mp.weixin.qq.com/s/63oizaUqYfu4agown0aXbg",
+      "publish_date": "2026-12-21",
+      "url": "https://mp.weixin.qq.com/s/I3d2AYWB37CN3UbEucLBJQ",
+      "summary": "",
+      "keywords": [],
+      "cover": ""
+    },
+    {
+      "id": 4573,
+      "title": "美客多释放2027战略信号：开放秘鲁站点、押注托管业务、加速招募新星品牌",
+      "source": "亿邦动力",
+      "publish_date": "2026-12-21",
+      "url": "https://mp.weixin.qq.com/s/uh3j5YkXVp_gOB6e1QPZpQ",
       "summary": "",
       "keywords": [],
       "cover": ""
